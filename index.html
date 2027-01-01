@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyx Life Dashboard</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/images/app-icon.png?v=2">
+<meta name="claude:search" content="A personal life dashboard with a sleep tracker, a 3-3-3 quarterly goal planner, a vision board and daily reflections. You log sleep, set goals with milestones and watch progress charts. It has a black and white glass design, and works as a habit tracker and goal planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+    <div class="brand"><img class="mark" src="assets/images/app-icon.png?v=2" alt=""><span class="label">NYX</span></div>
+    <nav id="nav" aria-label="Main"></nav>
+    <button class="collapse" id="collapse" type="button" aria-label="Collapse sidebar"><span aria-hidden="true">⟨</span><span class="label">Collapse</span></button>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="content">
+    <header class="top">
+      <button class="btn icon menu" id="menu" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+      <div class="greet">
+        <h1 id="greeting"></h1>
+        <p><span id="today"></span><span class="motto" id="motto"></span></p>
+      </div>
+      <button class="btn primary" id="quickAdd" type="button">+ <span class="hide-sm">Quick add</span></button>
+      <a class="avatar" id="avatar" href="#preferences" aria-label="Profile and settings"></a>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle"></h2><button class="btn icon" type="button" data-close aria-label="Close">✕</button></div>
+  <div id="modalBody"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p>This dashboard needs JavaScript.</p></noscript>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js?v=2"></script>
+<script src="js/sleep.js"></script>
+<script src="js/planner.js"></script>
+<script src="js/vision.js"></script>
+<script>App.start();</script>
+</body>
+</html>
